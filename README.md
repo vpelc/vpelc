@@ -42,11 +42,6 @@ philosophers	A simulation of the dining philosophers problem using threads and m
 push_swap	A sorting algorithm for two stacks using a limited set of operations.	C
 
 
-📊 GitHub stats
-
-https://github-readme-stats.vercel.app/api?username=vpelc&show_icons=true&theme=radical&hide_title=true
-https://github-readme-stats.vercel.app/api/top-langs/?username=vpelc&layout=compact&theme=radical
-
 📫 Contact
 
 GitHub: @vpelc
